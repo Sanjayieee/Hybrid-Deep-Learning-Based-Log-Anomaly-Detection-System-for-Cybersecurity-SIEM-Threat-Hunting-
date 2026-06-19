@@ -1,0 +1,123 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.hypothesis/
+.tox/
+.nox/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# Packaging and build artifacts
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+.pybuilder/
+target/
+
+# Test, coverage, and tooling output
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+*.cover
+*.py,cover
+cover/
+
+# Logs and runtime files
+*.log
+*.out
+*.err
+celerybeat-schedule
+celerybeat.pid
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Local environment / secrets
+.env
+.env.*
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+instance/
+
+# Editor and IDE files
+.vscode/
+.idea/
+.ropeproject/
+.spyderproject
+.spyproject
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project data, archives, models, and generated outputs
+logs.csv
+outputs/
+artifacts/
+data/
+datasets/
+raw_data/
+processed_data/
+models/
+checkpoints/
+SendAnywhere_543724/
+CICIDS2017 Dataset/
+*.csv
+*.tsv
+*.jsonl
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.keras
+*.h5
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.html
+*.png
+
+# Keep project metadata and docs
+!README.md
+!QUICKSTART.md
+!PROJECT_SUMMARY.md
+!requirements.txt
+!*.ipynb
